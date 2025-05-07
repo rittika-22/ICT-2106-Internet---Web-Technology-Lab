@@ -1,0 +1,42 @@
+*{
+    margin: auto;
+    padding: auto;
+}
+body{
+  background-image: url(/Lab\ Class-2/images/download.jpeg);
+  background-repeat: no-repeat;
+    background-color: rgb(114, 167, 122);
+    font-family: sans-serif;
+    text-align: justify;
+}
+p{
+    background-color: rgb(161, 116, 203);
+    
+}
+  a:link {
+    color: green;
+    background-color: transparent;
+    text-decoration: none;
+  }
+  
+  a:visited {
+    color: pink;
+    background-color: transparent;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    color: red;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+  
+  a:active {
+    color: yellow;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+  img{
+    display: block;
+    margin: auto;
+  }

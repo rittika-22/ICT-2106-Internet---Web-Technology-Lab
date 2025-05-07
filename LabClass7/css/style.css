@@ -1,0 +1,10 @@
+body {
+    background: linear-gradient(to right, #e0eafc, #cfdef3);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    color: aqua;
+  }
+.carousel-img {
+    height: 600px;
+    object-fit: cover;
+}

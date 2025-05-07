@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      p{
+        background-color: blueviolet;
+      }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body >
+    <p style="background-color: rgb(17, 17, 233);">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam, laudantium!</p>
+    <p> Lorem ipsum dolor : <q>Lorem, ipsum dolor. </q> </p>
+    <p>The <abbr title="World Health Organization">WHO</abbr></p>
+    <p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+    <bdo dir="rtl">This text will be written from right to left</bdo>
+    <p style="border: 3px solid mediumseagreen;">Lorem ipsum dolor sit amet.</p>
+    <a href="https://www.w3schools.com/" target="_top">Visit W3Schools!</a>
+    <a href="mailto:ijarin422@gmail.com">Send email</a>
+    <p><a href="#contact">Jump to contact</a></p>
+    <p><a href="#C4">Jump to Chapter 4</a></p>
+    <p><a href="#C10">Jump to Chapter 10</a></p>
+    <!-- <img src="images/download.jpeg" alt="image"> -->
+
+    <img src="images/download.jpeg" alt="Camera" usemap="#cam">
+    <map name="cam">
+      <area shape="rect" coords="55,55,300,300" href="images/download (1).jpeg" alt="">
+    </map>
+
+    <h2>The picture Element</h2>
+
+<picture>
+  <source media="(min-height: 550px)" srcset="images/img_food.jpg">
+  <source media="(min-height: 150px)" srcset="images/img_car.jpg">
+  <img src="images/img_girl.jpg" style="height:auto;">
+</picture>
+
+<p>Resize the browser to see different versions of the picture loading at different viewport sizes.
+The browser looks for the first source element where the media query matches the user's current viewport width,
+and fetches the image specified in the srcset attribute.</p>
+
+  </body>
+</html>

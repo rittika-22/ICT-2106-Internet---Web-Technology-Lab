@@ -1,0 +1,10 @@
+.light-blue{
+   background-color: rgb(174, 242, 242);
+   height: 100vh;
+}
+
+.deep-green{
+    color:rgb(0, 128, 83);
+    font-weight: bold;
+    font-size: 1.2rem;
+}

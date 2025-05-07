@@ -1,0 +1,123 @@
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #f0f7f9;
+  color: #333;
+  /* max-height:600px; */
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #013220;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffcccb;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(135deg, #ff6f61, #ff9472);
+  text-align: center;
+  padding: 3rem 1rem;
+  height: 200px;
+  color: white;
+  border-radius: 0 0 60px 60px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hero h1 {
+  font-size: 1.7rem;
+  margin-bottom: 0.7rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* About Section */
+.about {
+  padding: 1.5rem 1rem;
+  max-width: 1000px;
+  margin: auto;
+  background: #fff; /* Keeps it clean */
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #013220;
+  margin-bottom: 1rem; /* Added better spacing */
+}
+
+.about-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem; /* Increased gap for better spacing */
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 5px solid #ff7e5f; /* Added border for contrast */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); /* Adds a stronger hover effect */
+}
+
+.about-text {
+  max-width: 500px;
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #333; /* Slightly darker for better readability */
+}
