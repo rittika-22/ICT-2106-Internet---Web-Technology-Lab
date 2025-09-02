@@ -1,0 +1,13 @@
+.para-style{
+    color:red;
+    font-size: 3rem;
+    font-weight: bold;
+    font-style: italic;;
+}
+
+.col{
+    color: rgb(223, 9, 112);
+    background-color: antiquewhite;
+    margin: 5px;
+    padding: 4px 4px;
+}
